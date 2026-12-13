@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Hafiz bin Zahari — Creative Software Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhammad Hafiz bin Zahari, Final-Year Bachelor of Computer Science (Software Engineering) with Honours student at Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), Pekan, Pahang."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Creative Ambient Mesh & Grid -->
+  <div class="ambient-scene" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-shell">
+      <a href="#top" class="brand" aria-label="Muhammad Hafiz Home">
+        <span class="brand-mark">HZ</span>
+        <span class="brand-text">
+          <span class="brand-name">Hafiz Zahari</span>
+          <span class="brand-sub">Software Engineering</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">Craft</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Stack</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Honours</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let&rsquo;s Talk</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-links">
+        <a href="#about" class="mobile-link">Craft</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Stack</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#certifications" class="mobile-link">Honours</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Creative Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open for Industrial Training &middot; Sem 2 2026/2027</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m<br />
+            <span class="text-gradient">Muhammad Hafiz</span><br />
+            <span class="hero-title-sub">bin Zahari</span>
+          </h1>
+
+          <div class="dynamic-role" aria-live="polite">
+            <span class="role-prefix">&gt;_</span>
+            <span class="role-rotator" id="role-rotator">Full-Stack Web &amp; Laravel Engineer</span>
+            <span class="role-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-summary">
+            Final-year <strong>Bachelor of Computer Science (Software Engineering) with Honours</strong> student at
+            <strong>Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), Pekan, Pahang</strong> crafting
+            scalable <strong>Laravel &amp; PHP web platforms</strong>,
+            <strong>Flutter mobile apps</strong>, and <strong>on-device TensorFlow Lite AI</strong>
+            products, grounded in role-based security and <strong>ISO/IEC 25010</strong> quality assurance.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Info</a>
+            <button
+              type="button"
+              class="btn btn-ghost"
+              data-copy="hafizzahari150@gmail.com"
+              data-copy-label="Email address"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <span class="stat-num" data-count="3.32" data-decimals="2">3.32</span>
+              <span class="stat-label">UMPSA CGPA</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num" data-count="5240" data-decimals="0">5,240</span>
+              <span class="stat-label">AI Dataset Images</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num" data-count="100" data-decimals="0" data-suffix="%">100%</span>
+              <span class="stat-label">ISO 25010 QA Pass</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Creative Interactive Developer Console -->
+        <aside class="hero-console reveal" aria-label="Interactive developer showcase">
+          <div class="console-window spotlight-card">
+            <div class="console-topbar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot-red"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-green"></span>
+              </div>
+              <div class="console-tabs" role="tablist" aria-label="Developer spec views">
+                <button type="button" class="console-tab active" data-tab="profile" role="tab" aria-selected="true">profile.json</button>
+                <button type="button" class="console-tab" data-tab="qa" role="tab" aria-selected="false">iso25010.log</button>
+                <button type="button" class="console-tab" data-tab="ai" role="tab" aria-selected="false">foodlens.ai</button>
+              </div>
+            </div>
+
+            <div class="console-profile-bar">
+              <div class="avatar-frame">
+                <img
+                  src="asset/photo_2024-12-18_00-00-54.jpg"
+                  alt="Muhammad Hafiz bin Zahari"
+                  class="avatar-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="avatar-fallback" aria-hidden="true">HZ</div>
+              </div>
+              <div class="profile-id">
+                <div class="profile-id-top">
+                  <h2>Muhammad Hafiz bin Zahari</h2>
+                  <span class="dean-badge">Dean&rsquo;s List 3/6</span>
+                </div>
+                <p class="profile-degree">Bachelor of Computer Science (Software Engineering) with Honours</p>
+                <p class="profile-uni">Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), Pekan, Pahang</p>
+              </div>
+            </div>
+
+            <!-- Tab Panel 1: Profile JSON -->
+            <div class="console-panel active" data-panel="profile" role="tabpanel">
+              <pre class="code-block"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"Bachelor of Computer Science (Software Engineering) with Honours"</span>,
+  <span class="tok-key">"university"</span>: <span class="tok-str">"Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), Pekan, Pahang"</span>,
+  <span class="tok-key">"internship"</span>: <span class="tok-str">"Sem 2 2026/2027"</span>,
+  <span class="tok-key">"core_stack"</span>: [<span class="tok-str">"Laravel 12"</span>, <span class="tok-str">"Flutter"</span>, <span class="tok-str">"MySQL"</span>, <span class="tok-str">"Supabase"</span>],
+  <span class="tok-key">"ai_edge"</span>: [<span class="tok-str">"TensorFlow Lite"</span>, <span class="tok-str">"Gemini API"</span>],
+  <span class="tok-key">"standards"</span>: <span class="tok-str">"ISO/IEC 25010 &amp; RBAC Security"</span>
+<span class="tok-brace">}</span></code></pre>
+            </div>
+
+            <!-- Tab Panel 2: ISO 25010 QA Report -->
+            <div class="console-panel" data-panel="qa" role="tabpanel" hidden>
+              <div class="qa-console">
+                <div class="qa-header-line">
+                  <span>ISO/IEC 25010:2023 VALIDATION SUITE</span>
+                  <span class="qa-pass-pill">40 / 40 PASSED</span>
+                </div>
+                <div class="qa-row">
+                  <span>Functional Correctness</span>
+                  <div class="qa-bar"><span style="width: 100%"></span></div>
+                  <span class="qa-score">5/5</span>
+                </div>
+                <div class="qa-row">
+                  <span>RBAC Access Control</span>
+                  <div class="qa-bar"><span style="width: 100%"></span></div>
+                  <span class="qa-score">10/10</span>
+                </div>
+                <div class="qa-row">
+                  <span>Recipe Stock Accuracy</span>
+                  <div class="qa-bar"><span style="width: 100%"></span></div>
+                  <span class="qa-score">15/15</span>
+                </div>
+                <div class="qa-row">
+                  <span>Input Validation</span>
+                  <div class="qa-bar"><span style="width: 100%"></span></div>
+                  <span class="qa-score">10/10</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab Panel 3: FoodLens AI Specs -->
+            <div class="console-panel" data-panel="ai" role="tabpanel" hidden>
+              <div class="ai-console">
+                <div class="ai-scan-row">
+                  <span class="ai-dot"></span>
+                  <span>On-Device TFLite CNN &middot; Real-Time Inference</span>
+                </div>
+                <div class="ai-spec-grid">
+                  <div class="ai-spec-box">
+                    <span class="ai-spec-val">5,240</span>
+                    <span class="ai-spec-lbl">Labeled Images</span>
+                  </div>
+                  <div class="ai-spec-box">
+                    <span class="ai-spec-val">4 Classes</span>
+                    <span class="ai-spec-lbl">Malaysian Kuih</span>
+                  </div>
+                  <div class="ai-spec-box">
+                    <span class="ai-spec-val">Gemini API</span>
+                    <span class="ai-spec-lbl">Nutrition &amp; Culture</span>
+                  </div>
+                  <div class="ai-spec-box">
+                    <span class="ai-spec-val">Supabase RLS</span>
+                    <span class="ai-spec-lbl">Cloud Scan History</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="console-footer">
+              <span class="console-status"><span class="mini-dot"></span> Ready for Industrial Training</span>
+              <span class="console-loc">Malaysia (MY)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Kinetic Tech Marquee -->
+    <div class="marquee-wrap" aria-label="Core technologies and engineering capabilities">
+      <div class="marquee-track">
+        <span>FLUTTER &amp; DART</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>LARAVEL 12 &amp; PHP 8.2</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>TENSORFLOW LITE CNN</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>GOOGLE GEMINI API</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>SUPABASE POSTGRESQL &amp; RLS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>ISO/IEC 25010:2023 SQA</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>AWS CLOUD PRACTITIONER</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>RBAC &amp; SECURITY TESTING</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>HAVERSINE GEOFENCING</span>
+        <span class="marquee-sep">&#10022;</span>
+        <!-- Duplicate for seamless loop -->
+        <span>FLUTTER &amp; DART</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>LARAVEL 12 &amp; PHP 8.2</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>TENSORFLOW LITE CNN</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>GOOGLE GEMINI API</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>SUPABASE POSTGRESQL &amp; RLS</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>ISO/IEC 25010:2023 SQA</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>AWS CLOUD PRACTITIONER</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>RBAC &amp; SECURITY TESTING</span>
+        <span class="marquee-sep">&#10022;</span>
+        <span>HAVERSINE GEOFENCING</span>
+        <span class="marquee-sep">&#10022;</span>
+      </div>
+    </div>
+
+    <!-- Engineering Craft Bento -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Engineering Craft</span>
+          <h2 class="section-title">Where creative interfaces meet rock-solid software engineering.</h2>
+          <p class="section-subtitle">
+            Every system I build balances clean architecture, intuitive user journeys, and verifiable quality standards.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card spotlight-card reveal">
+            <span class="craft-index">01</span>
+            <div class="craft-icon craft-icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 17v4"></path>
+              </svg>
+            </div>
+            <h3>Full-Stack Web Systems</h3>
+            <p>
+              Architecting multi-role platforms with Laravel 12, PHP, MySQL, and JavaScript—complete with workflow routing, audit logging, and automated DomPDF / Excel reporting.
+            </p>
+          </article>
+
+          <article class="craft-card spotlight-card reveal">
+            <span class="craft-index">02</span>
+            <div class="craft-icon craft-icon-teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                <path d="M12 18h.01"></path>
+              </svg>
+            </div>
+            <h3>Flutter Mobile &amp; Edge AI</h3>
+            <p>
+              Shipping cross-platform Flutter apps with on-device TensorFlow Lite CNN inference, Google Gemini API enrichment, Supabase RLS, and GPS geofencing.
+            </p>
+          </article>
+
+          <article class="craft-card spotlight-card reveal">
+            <span class="craft-index">03</span>
+            <div class="craft-icon craft-icon-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Security &amp; ISO/IEC 25010 QA</h3>
+            <p>
+              Building trust through server-side RBAC guards, salted hashing, session regeneration, and formal ISO/IEC 25010 functional and security validation suites.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creative Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">02 / Selected Builds</span>
+            <h2 class="section-title">Featured Engineering Projects</h2>
+            <p class="section-subtitle">
+              Click any card to open its full technical breakdown, security architecture, and measured outcomes.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (5)</button>
+            <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile &amp; AI</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack Web</button>
+            <button type="button" class="filter-btn" data-filter="qa" role="tab" aria-selected="false">Security &amp; QA</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: FoodLens -->
+          <article
+            class="project-card project-featured spotlight-card reveal"
+            data-categories="mobile qa"
+            data-project-id="foodlens"
+            tabindex="0"
+            role="button"
+            aria-label="View details for FoodLens AI-Powered Mobile Food Recognition App"
+          >
+            <div class="project-visual visual-foodlens" aria-hidden="true">
+              <div class="visual-scanline"></div>
+              <div class="foodlens-reticle">
+                <span class="reticle-corner tl"></span>
+                <span class="reticle-corner tr"></span>
+                <span class="reticle-corner bl"></span>
+                <span class="reticle-corner br"></span>
+                <div class="reticle-content">
+                  <span class="reticle-tag">TFLite CNN &middot; LIVE</span>
+                  <strong>Malaysian Kuih Classifier</strong>
+                  <div class="conf-bars">
+                    <div class="conf-row"><span>Kuih Lapis</span><div class="conf-track"><i style="width:96%"></i></div><span>96%</span></div>
+                    <div class="conf-row"><span>Ondeh-Ondeh</span><div class="conf-track"><i style="width:82%"></i></div><span>82%</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="visual-float-chips">
+                <span>5,240 Images</span>
+                <span>Gemini API</span>
+                <span>Supabase RLS</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-badge badge-accent">Final Year Project</span>
+                <span class="project-year">2026</span>
+              </div>
+
+              <h3 class="project-title">FoodLens &mdash; AI-Powered Mobile Food Recognition App</h3>
+              <p class="project-desc">
+                Cross-platform Flutter app running an on-device TensorFlow Lite CNN trained on 5,240 labeled images (4 traditional Malaysian kuih classes) with real-time confidence scores, enriched by Google Gemini API and backed by Supabase PostgreSQL with Row-Level Security.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-tags">
+                  <span>Flutter</span>
+                  <span>TensorFlow Lite</span>
+                  <span>Gemini API</span>
+                  <span>Supabase</span>
+                </div>
+                <span class="project-cta">
+                  Inspect Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Ayam Gepuk -->
+          <article
+            class="project-card spotlight-card reveal"
+            data-categories="web qa"
+            data-project-id="ayam-gepuk"
+            tabindex="0"
+            role="button"
+            aria-label="View details for Ayam Gepuk F&B Inventory Management System"
+          >
+            <div class="project-visual visual-qa" aria-hidden="true">
+              <div class="qa-visual-grid">
+                <div class="qa-dial">
+                  <span>100%</span>
+                  <small>40/40 PASS</small>
+                </div>
+                <div class="qa-mini-bars">
+                  <div><span>Functional</span><b>5/5</b></div>
+                  <div><span>RBAC Access</span><b>10/10</b></div>
+                  <div><span>Recipe Sync</span><b>15/15</b></div>
+                  <div><span>Validation</span><b>10/10</b></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-badge">Team of 3 &middot; Module 3 Lead</span>
+                <span class="project-year">2026</span>
+              </div>
+
+              <h3 class="project-title">Ayam Gepuk F&amp;B Inventory Management System</h3>
+              <p class="project-desc">
+                Dynamic Menu &amp; Recipe Management synced with live inventory stock, protected by server-side RBAC, salted hashing, audit logging, and verified under ISO/IEC 25010:2023.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-tags">
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                  <span>JavaScript</span>
+                  <span>ISO/IEC 25010</span>
+                </div>
+                <span class="project-cta">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: SAMS -->
+          <article
+            class="project-card spotlight-card reveal"
+            data-categories="mobile qa"
+            data-project-id="sams"
+            tabindex="0"
+            role="button"
+            aria-label="View details for Student Academic Management System (SAMS)"
+          >
+            <div class="project-visual visual-radar" aria-hidden="true">
+              <div class="radar-rings">
+                <span class="ring r1"></span>
+                <span class="ring r2"></span>
+                <span class="ring r3"></span>
+                <span class="radar-pin"></span>
+              </div>
+              <div class="radar-meta">
+                <span class="radar-chip">500 m Geofence</span>
+                <span class="radar-code">CODE: 7K9-M2X</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-badge">Team Project</span>
+                <span class="project-year">2026</span>
+              </div>
+
+              <h3 class="project-title">Student Academic Management System (SAMS)</h3>
+              <p class="project-desc">
+                GPS-Verified Attendance Module with cryptographically secure 6-character session codes, Haversine campus geofencing (500 m radius), real-time lecturer monitoring, and downloadable reports.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-tags">
+                  <span>Flutter</span>
+                  <span>Dart</span>
+                  <span>Supabase</span>
+                  <span>Geolocator</span>
+                </div>
+                <span class="project-cta">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: MySebenarnya -->
+          <article
+            class="project-card spotlight-card reveal"
+            data-categories="web qa"
+            data-project-id="mysebenarnya"
+            tabindex="0"
+            role="button"
+            aria-label="View details for MySebenarnya MCMC Inquiry and News Verification Portal"
+          >
+            <div class="project-visual visual-flow" aria-hidden="true">
+              <div class="flow-nodes">
+                <span class="flow-node">Public</span>
+                <span class="flow-arrow">&rarr;</span>
+                <span class="flow-node flow-node-accent">MCMC Staff</span>
+                <span class="flow-arrow">&rarr;</span>
+                <span class="flow-node">Gov Agency</span>
+              </div>
+              <div class="flow-exports">
+                <span>DomPDF Export</span>
+                <span>Maatwebsite Excel</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-badge">Multi-Role Portal</span>
+                <span class="project-year">2025 &ndash; 2026</span>
+              </div>
+
+              <h3 class="project-title">MySebenarnya &mdash; MCMC Inquiry &amp; News Verification Portal</h3>
+              <p class="project-desc">
+                Multi-role Laravel 12 workflows connecting Public Users, MCMC Staff, and Government Agencies for inquiry routing, progress tracking, notifications, and PDF/Excel report exports.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-tags">
+                  <span>Laravel 12</span>
+                  <span>PHP 8.2</span>
+                  <span>MySQL</span>
+                  <span>DomPDF</span>
+                </div>
+                <span class="project-cta">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: MyPetakom -->
+          <article
+            class="project-card spotlight-card reveal"
+            data-categories="web"
+            data-project-id="mypetakom"
+            tabindex="0"
+            role="button"
+            aria-label="View details for MyPetakom Faculty Student Association Portal"
+          >
+            <div class="project-visual visual-merit" aria-hidden="true">
+              <div class="qr-mock">
+                <span></span><span></span><span></span>
+                <span></span><span class="qr-accent"></span><span></span>
+                <span></span><span></span><span></span>
+              </div>
+              <div class="sparkline">
+                <i style="height: 36%"></i>
+                <i style="height: 55%"></i>
+                <i style="height: 48%"></i>
+                <i style="height: 78%"></i>
+                <i style="height: 94%"></i>
+              </div>
+              <span class="merit-tag">QR Merit &amp; Analytics</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-top">
+                <span class="project-badge">Team of 4 &middot; Module 4 Lead</span>
+                <span class="project-year">2025</span>
+              </div>
+
+              <h3 class="project-title">MyPetakom &mdash; Faculty Student Association Portal</h3>
+              <p class="project-desc">
+                Merit Management module enabling student claim drafts with document uploads, advisor approval workflows, QR-code merit verification, and interactive semester analytics.
+              </p>
+
+              <div class="project-footer">
+                <div class="tech-tags">
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                  <span>JavaScript</span>
+                  <span>HTML/CSS</span>
+                </div>
+                <span class="project-cta">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Technical Stack</span>
+          <h2 class="section-title">Tools, Frameworks &amp; Cloud Ecosystem</h2>
+          <p class="section-subtitle">
+            Hands-on technologies used to design, secure, test, and ship full-stack and mobile applications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group skill-cyan spotlight-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-dot"></span>
+              <h3>Languages</h3>
+              <span class="skill-count">09</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">PHP</span>
+              <span class="skill-pill">Dart</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">Java</span>
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group skill-teal spotlight-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-dot"></span>
+              <h3>Frameworks &amp; AI / APIs</h3>
+              <span class="skill-count">08</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Flutter</span>
+              <span class="skill-pill">Laravel 12</span>
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express.js</span>
+              <span class="skill-pill">Tailwind CSS</span>
+              <span class="skill-pill">Bootstrap 5</span>
+              <span class="skill-pill">TensorFlow Lite (CNN)</span>
+              <span class="skill-pill">Google Gemini API</span>
+            </div>
+          </div>
+
+          <div class="skill-group skill-violet spotlight-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-dot"></span>
+              <h3>Databases &amp; Cloud</h3>
+              <span class="skill-count">06</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">Supabase (PostgreSQL, Auth, RLS)</span>
+              <span class="skill-pill">AWS</span>
+              <span class="skill-pill">Google Cloud</span>
+              <span class="skill-pill">Microsoft Azure</span>
+              <span class="skill-pill">Oracle Cloud</span>
+            </div>
+          </div>
+
+          <div class="skill-group skill-amber spotlight-card reveal">
+            <div class="skill-group-header">
+              <span class="skill-dot"></span>
+              <h3>Tools &amp; Engineering</h3>
+              <span class="skill-count">08</span>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">XAMPP</span>
+              <span class="skill-pill">Figma</span>
+              <span class="skill-pill">Agile / Scrum</span>
+              <span class="skill-pill">ISO/IEC 25010 SQA</span>
+              <span class="skill-pill">Functional &amp; Security Testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Bachelor of Computer Science (Software Engineering) with Honours</h3>
+                  <p class="timeline-org">Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA), Pekan, Pahang</p>
+                </div>
+                <div class="timeline-badges">
+                  <span class="date-badge">Sep 2023 &ndash; Sep 2027</span>
+                  <span class="gpa-badge">CGPA 3.32 / 4.00</span>
+                </div>
+              </div>
+
+              <div class="coursework-block">
+                <span class="coursework-label">Relevant Coursework</span>
+                <div class="coursework-tags">
+                  <span>Web Engineering</span>
+                  <span>Database Systems</span>
+                  <span>Software Quality Assurance</span>
+                  <span>Software Testing</span>
+                  <span>Data Structures &amp; Algorithms</span>
+                  <span>Cloud Computing</span>
+                  <span>Artificial Intelligence Techniques</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card spotlight-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Malaysian Matriculation Programme</h3>
+                  <p class="timeline-org">Kelantan Matriculation College</p>
+                </div>
+                <div class="timeline-badges">
+                  <span class="date-badge">2022 &ndash; 2023</span>
+                  <span class="gpa-badge">CGPA 3.63 / 4.00</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Languages Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Credentials &amp; Languages</span>
+          <h2 class="section-title">Certifications, Honours &amp; Languages</h2>
+        </div>
+
+        <div class="credentials-layout">
+          <div class="certs-list">
+            <article class="cert-card spotlight-card reveal">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">Oct 2026</span>
+                <h3>AWS Cloud Practitioner Essentials</h3>
+                <p>AWS Training &amp; Certification</p>
+              </div>
+            </article>
+
+            <article class="cert-card spotlight-card reveal">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">Jun 2026</span>
+                <h3>Certificate of Competency: Cross-Platform Mobile App Development with Flutter</h3>
+                <p>Academy for Advanced TVET, UMPSA</p>
+              </div>
+            </article>
+
+            <article class="cert-card spotlight-card reveal">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <div class="cert-info">
+                <span class="cert-date">Academic Distinction</span>
+                <h3>Dean&rsquo;s List Award</h3>
+                <p>Achieved in 3 out of 6 Semesters &middot; Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</p>
+              </div>
+            </article>
+          </div>
+
+          <aside class="languages-card spotlight-card reveal" aria-label="Spoken Languages">
+            <span class="mono-tag">communication.languages</span>
+            <h3>Languages</h3>
+            <p class="languages-note">Ready to collaborate across technical teams, clients, and documentation.</p>
+
+            <div class="lang-list">
+              <div class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">Malay</span>
+                  <span class="lang-level">Native</span>
+                </div>
+                <div class="lang-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Malay Native">
+                  <span style="width: 100%"></span>
+                </div>
+              </div>
+
+              <div class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Proficient</span>
+                </div>
+                <div class="lang-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="English Proficient">
+                  <span style="width: 88%"></span>
+                </div>
+              </div>
+
+              <div class="lang-item">
+                <div class="lang-row">
+                  <span class="lang-name">Japanese</span>
+                  <span class="lang-level">Beginner</span>
+                </div>
+                <div class="lang-bar" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100" aria-label="Japanese Beginner">
+                  <span style="width: 30%"></span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Contact Hub (No Non-Functional Form) -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-hub spotlight-card reveal">
+          <div class="contact-hub-top">
+            <div class="availability-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Software Developer Industrial Training &middot; Sem 2 2026/2027</span>
+            </div>
+
+            <h2 class="contact-headline">
+              Let&rsquo;s build something <span class="text-gradient">reliable &amp; impactful</span> together.
+            </h2>
+
+            <p class="contact-lead">
+              Reach out directly via WhatsApp, Gmail, phone, or copy my contact details with one click.
+            </p>
+
+            <div class="contact-cta-row">
+              <a
+                href="https://wa.me/60134506887?text=Hi%20Muhammad%20Hafiz%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20an%20opportunity."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Chat on WhatsApp
+              </a>
+
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=hafizzahari150@gmail.com&su=Industrial%20Training%20Opportunity%20(Sem%202%202026%2F2027)"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                Email via Gmail
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-cards-grid">
+            <div class="contact-tile">
+              <div class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-tile-body">
+                <span class="contact-label">Email Address</span>
+                <a href="mailto:hafizzahari150@gmail.com" class="contact-value">hafizzahari150@gmail.com</a>
+              </div>
+              <button type="button" class="copy-chip" data-copy="hafizzahari150@gmail.com" data-copy-label="Email address">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-tile-body">
+                <span class="contact-label">Phone / WhatsApp</span>
+                <a href="tel:+60134506887" class="contact-value">+6013-4506887</a>
+              </div>
+              <button type="button" class="copy-chip" data-copy="+6013-4506887" data-copy-label="Phone number">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-tile">
+              <div class="contact-tile-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-tile-body">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Kampung Nibong, 17500 Tanah Merah, Kelantan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Muhammad Hafiz bin Zahari &middot; Software Engineering Portfolio</p>
+      <div class="footer-links">
+        <a href="https://wa.me/60134506887" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hafizzahari150@gmail.com" target="_blank" rel="noopener noreferrer">Gmail</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="project-badge badge-accent" id="modal-badge"></span>
+          <span class="modal-year" id="modal-year"></span>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-overview" id="modal-overview"></p>
+
+      <div class="modal-metrics" id="modal-metrics"></div>
+
+      <div class="modal-section">
+        <h4>Key Engineering Highlights</h4>
+        <ul class="modal-list" id="modal-highlights"></ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Technology Stack</h4>
+        <div class="tech-tags" id="modal-stack"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
