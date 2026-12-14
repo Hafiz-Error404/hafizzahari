@@ -69,7 +69,7 @@
       year: '2025 – 2026',
       title: 'MySebenarnya — MCMC Inquiry & News Verification Portal',
       overview:
-        'A structured multi-role Laravel 12 web platform built to streamline public news-verification inquiries between citizens, MCMC officers, and government agencies.',
+        'A structured multi-role Laravel web platform built to streamline public news-verification inquiries between citizens, MCMC officers, and government agencies.',
       metrics: [
         '3 User Roles',
         'Agency Jurisdiction Routing',
@@ -77,11 +77,11 @@
         'Maatwebsite Excel Exports',
       ],
       highlights: [
-        'Implemented multi-role Laravel 12 workflows serving Public Users, MCMC Staff, and Government Agencies with strict role separation.',
+        'Implemented multi-role Laravel workflows serving Public Users, MCMC Staff, and Government Agencies with strict role separation.',
         'Built end-to-end inquiry submission, agency jurisdiction assignment, real-time progress tracking, and user notifications.',
         'Added automated administrative reporting with PDF and Excel exports powered by DomPDF and Maatwebsite Excel.',
       ],
-      stack: ['Laravel 12', 'PHP 8.2', 'MySQL', 'DomPDF', 'Maatwebsite Excel'],
+      stack: ['Laravel', 'PHP', 'MySQL', 'DomPDF', 'Maatwebsite Excel'],
     },
     mypetakom: {
       badge: 'Team of 4 · Module 4 Lead',
