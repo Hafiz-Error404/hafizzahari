@@ -43,7 +43,7 @@
         'Implemented server-side role-based access control (RBAC) guards, salted password hashing, session ID regeneration, and security audit logging.',
         'Executed systematic ISO/IEC 25010:2023 quality validation covering Functional Correctness, Security, Interaction Capability, and Reliability—achieving 100% pass rates across functional (5/5), access control (10/10), recipe accuracy (15/15), and input validation (10/10) test cases.',
       ],
-      stack: ['PHP', 'MySQL', 'JavaScript', 'HTML5', 'CSS3', 'RBAC', 'ISO/IEC 25010:2023'],
+      stack: ['PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS', 'RBAC', 'ISO/IEC 25010:2023'],
     },
     sams: {
       badge: 'Team Project',
@@ -100,7 +100,7 @@
         'Built advisor review and approval workflows alongside QR-code merit verification for event and activity validation.',
         'Created interactive semester merit analytics to help students and faculty advisors monitor progress clearly.',
       ],
-      stack: ['PHP', 'MySQL', 'JavaScript', 'HTML5', 'CSS3', 'QR Verification'],
+      stack: ['PHP', 'MySQL', 'JavaScript', 'HTML', 'CSS', 'QR Verification'],
     },
   };
 
